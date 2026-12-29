@@ -2,11 +2,11 @@
 
 <p align="center"><strong>你一打字，桌角的小福猩就跟着敲。打得越快，它越着急。</strong></p>
 
-<p align="center">免费桌宠 · macOS 和 Windows · v1.0.0</p>
+<p align="center">免费桌宠 · macOS 和 Windows · v1.0.1</p>
 
 <p align="center">
-  <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.0/Fuxing-1.0.0-macOS-arm64.zip"><img src="showcase/mac.png" width="45%" alt="下载 Mac 版 · macOS 14 及以上 · Apple 芯片"></a>
-  <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.0/Fuxing-1.0.0-win-x64.zip"><img src="showcase/win.png" width="45%" alt="下载 Windows x64"></a>
+  <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.1/Fuxing-1.0.1-macOS-arm64.zip"><img src="showcase/mac.png" width="45%" alt="下载 Mac 版 · macOS 14 及以上 · Apple 芯片"></a>
+  <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.1/Fuxing-1.0.1-win-x64.zip"><img src="showcase/win.png" width="45%" alt="下载 Windows x64"></a>
 </p>
 
 <p align="center"><a href="#下载与安装">怎么安装</a>　·　<a href="#工位小贴士">一起玩什么</a>　·　<a href="#键盘同步与隐私">键盘同步与隐私</a></p>
@@ -50,10 +50,10 @@
 
 <p>选好你的电脑，点下面的链接就能下载。</p>
 
-<p><strong><a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.0/Fuxing-1.0.0-macOS-arm64.zip">下载 Mac 版</a></strong>　20.96 MB · Apple 芯片 · macOS 14 及以上</p>
+<p><strong><a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.1/Fuxing-1.0.1-macOS-arm64.zip">下载 Mac 版</a></strong>　20.96 MB · Apple 芯片 · macOS 14 及以上</p>
 <p>双击 ZIP 解压，把「小福猩的打工日记」拖进「应用程序」，再从那里打开。想看看自己的 Mac 用的是什么芯片，点左上角的苹果菜单，选「关于本机」。</p>
 
-<p><strong><a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.0/Fuxing-1.0.0-win-x64.zip">下载 Windows 版</a></strong>　152.49 MB · Windows x64</p>
+<p><strong><a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.1/Fuxing-1.0.1-win-x64.zip">下载 Windows 版</a></strong>　152.49 MB · Windows x64</p>
 <p>右键点击 ZIP，选「全部解压」。打开解压后的 <code>Fuxing</code> 文件夹，双击 <code>Fuxing.exe</code>。以后想换个地方放，记得把整个文件夹一起搬过去。</p>
 
 ## 键盘同步与隐私
@@ -71,7 +71,7 @@
 
 <details>
 <summary>为什么系统提示无法验证开发者或发布者？</summary>
-<p>Mac 版用了临时签名，尚未经过 Apple 公证。Windows 版尚未签名。你可以用 <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.0/SHA256.txt">SHA256.txt</a> 核对安装包。若校验值不一致或系统报告恶意软件，请停止运行。</p>
+<p>Mac 版用了临时签名，尚未经过 Apple 公证。Windows 版尚未签名。你可以用 <a href="https://github.com/easyDes1gn/fuxing-diary/releases/download/v1.0.1/SHA256.txt">SHA256.txt</a> 核对安装包。若校验值不一致或系统报告恶意软件，请停止运行。</p>
 </details>
 
 <details>
