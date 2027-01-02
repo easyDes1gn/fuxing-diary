@@ -1,0 +1,28 @@
+name: Hold v2 for release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/hold-v2.yml']
+permissions: {}
+jobs:
+  draft:
+    if: github.repository == 'easyDes1gn/fuxing-diary' && github.actor == 'easyDes1gn' && github.event.before == 'fe6774e27924f0a79bf99e4c4d3dd71c2bcd36e5' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Return v2 to drafts and verify its assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint='repos/easyDes1gn/fuxing-diary/releases/507333392'
+          current=$(gh api "$endpoint")
+          jq -e '.tag_name == "v2" and .draft == false and .immutable == false and (.assets | length) == 5' <<< "$current"
+          saved=$(gh api "$endpoint" --method PATCH -F draft=true)
+          jq -e '.tag_name == "v2" and .draft == true' <<< "$saved"
+          assets='[.assets[] | [.id, .name, .digest]] | sort'
+          diff <(jq -S "$assets" <<< "$current") <(jq -S "$assets" <<< "$saved")
+          echo 'v2 is a draft with all five assets intact.'
